@@ -1,0 +1,7 @@
+label,model,concurrency,requests,errors,ttft_p50_s,ttft_p95_s,tokens_per_s_per_user_p50,throughput_tokens_per_s,reasoning
+before,llama3.2:3b,1,10,0,2.21,2.301,35.0,18.8,False
+before,llama3.2:3b,2,10,0,2.422,5.854,35.0,29.3,False
+after,llama3.2:1b,1,10,0,2.115,2.181,54.5,26.2,False
+after,llama3.2:1b,2,10,0,2.208,4.096,55.9,43.8,False
+after,llama3.2:1b,1,10,0,2.092,2.123,55.7,26.8,False
+after,llama3.2:1b,2,10,0,2.793,4.76,55.6,40.9,False
